@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetario de Kari y Cande</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Recetario de Kari y Cande</h1>
+        <div class="portada-container">
+            <img src="portada.jpg" alt="Kari y Cande en la cocina" class="img-portada">
+        </div>
+        <p class="tagline">El legado culinario de la familia Liendo</p>
+    </header>
+
+    <section class="buscador-seccion">
+        <div class="search-container">
+            <input type="text" id="inputBusqueda" placeholder="¿Qué quieres cocinar hoy? (Ej: Quesillo, Pan...)" onkeyup="filtrarRecetas()">
+            <div id="resultadosBusqueda" class="resultados-lista"></div>
+        </div>
+    </section>
+
+    <main id="categorias">
+    <!-- Enlace a Batidos -->
+    <a href="batidos.html" class="categoria-link">
+        <section class="categoria-card">
+            <h2>Batidos Pesados</h2>
+            <p>Aprende la técnica de 12 huevos y claras a <strong>punto de nieve</strong> [1].</p>
+        </section>
+    </a>
+    
+    <!-- Enlace a Especialidades -->
+    <a href="especialidades.html" class="categoria-link">
+        <section class="categoria-card">
+            <h2>Especialidades de Cande</h2>
+            <p>La famosa <strong>Torta de Pan</strong> (desmolde caliente) y el <strong>Quesillo</strong> [2, 3].</p>
+        </section>
+    </a>
+
+    <!-- Enlace a Galletas -->
+    <a href="galletas.html" class="categoria-link">
+        <section class="categoria-card">
+            <h2>Galletas y Pastas</h2>
+            <p>Prepara el melao para las <strong>Catalinas de Olga</strong> [4].</p>
+        </section>
+    </a>
+
+    <!-- Enlace a Postres -->
+    <a href="postres.html" class="categoria-link">
+        <section class="categoria-card">
+            <h2>Postres y Dulces</h2>
+            <p>El secreto del <strong>Merengue Italiano</strong> a 118°C [4].</p>
+        </section>
+    </a>
+</main>
+
+    <footer>
+        <p>Realizado por <strong>Oswaldo Peña</strong></p>
+        <p>En honor a <strong>Candelaria Liendo</strong> y <strong>Karilyn Liendo</strong></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
