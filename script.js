@@ -30,3 +30,15 @@ function filtrarRecetas() {
         contenedor.appendChild(a);
     });
 }
+
+const recetas = [
+    // ... (mantén las anteriores y agrega estas)
+    { nombre: "Torta Valeva 1kg (8 huevos)", url: "batidos.html" },
+    { nombre: "Torta Blanca (10 huevos)", url: "batidos.html" },
+    { nombre: "Torta de Guayaba (con Yogurt)", url: "especialidades.html" },
+    { nombre: "Quesillo Gobbta's (Leche en polvo)", url: "especialidades.html" },
+    { nombre: "Masa de Pan (Levadura y leche tibia)", url: "especialidades.html" },
+    { nombre: "Bizcochuelo Tres Leches", url: "postres.html" },
+    { nombre: "Torta Taza Brownie (Microondas)", url: "postres.html" },
+    { nombre: "Torta de Plátanos (con Vino)", url: "especialidades.html" }
+];
